@@ -81,6 +81,11 @@ jobs:
       #
       # Same structural limit as the e2e step, therefore: a fork PR cannot see
       # these secrets, so this gate belongs on the same side of that line.
+      #
+      # CI-ONLY: deploy.yml does not run this step. `vite-node` is a pinned
+      # devDependency so `npx` uses the local binary on the LOCKED vite. Unpinned,
+      # npx fetched vite-node with its own newest vite 8 (8.4.0+, 2026-11-26), and
+      # @cloudflare/vite-plugin 1.42.3 died under it: "reading 'addId'".
       - name: Golden fixtures are up to date with the web serializer
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
