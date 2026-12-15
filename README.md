@@ -36,7 +36,7 @@ same math is an excellent way to end up with two different answers, so the Swift
 serializer is held to producing byte-identical output to the web one.
 `ios/tools/gen-engine-fixtures.ts` runs the actual web serializer to emit
 `golden.json`, and `SerializeGoldenTests` checks Swift against it. Regenerate
-with `npx vite-node ios/tools/gen-engine-fixtures.ts`. Don't hand-edit the
+with `npm run fixtures` (no Cloudflare login needed). Don't hand-edit the
 fixtures, or the test is checking Swift against your typing.
 
 **Web:** Preact and `@preact/signals`, state in `src/client/state.ts`, client-side

@@ -3,7 +3,10 @@
 // client and the Worker compile). The Swift engine must reproduce these
 // byte-for-byte. Run from the repo root:
 //
-//   npx vite-node ios/tools/gen-engine-fixtures.ts
+//   npm run fixtures
+//
+// (vite-node with vite.fixtures.config.ts, which has no plugins: no Cloudflare login or
+// network needed. `npx vite-node ios/tools/gen-engine-fixtures.ts` writes the same bytes.)
 //
 // Output: ios/KaleidoEngine/Tests/KaleidoEngineTests/Fixtures/golden.json
 //
