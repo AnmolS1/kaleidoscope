@@ -17,7 +17,8 @@
     "typecheck": "tsc -b",
     "lint": "eslint .",
     "db:migrate": "wrangler d1 migrations apply kaleidoscope --remote",
-    "db:migrate:local": "wrangler d1 migrations apply kaleidoscope --local"
+    "db:migrate:local": "wrangler d1 migrations apply kaleidoscope --local",
+    "fixtures": "vite-node --config vite.fixtures.config.ts ios/tools/gen-engine-fixtures.ts"
   },
   "dependencies": {
     "@peculiar/x509": "^2.0.0",
